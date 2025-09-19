@@ -1,0 +1,97 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+.app-container {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 170, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rating-container {
+    background-color: white;
+    border-radius: 30px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 15px;
+}
+.star {
+  transition: color 0.2s ease-in-out;
+  color: #ccc;
+}
+.star.active{
+  color:gold;
+}
+.feedback {
+  font-size: 24px;
+  font-weight: bold;
+}
+.submit-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+  border-radius: 5px;
+}
+.submit-btn:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+.submit-btn:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+
+}
+.modal {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  width: 300px;
+}
+.modal h2 {
+  margin-bottom: 2px;
+  color: #333;
+
+}
+.close-btn {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+  border-radius: 5px;
+}
+.close.btn {
+  background-color: darkred;
+}
